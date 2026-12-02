@@ -86,6 +86,7 @@ export const COMPANY_INFO = {
   logoUrl: '/assets/aistudio/WhatsApp_Image_2026-11-23_at_5.48.41_PM_fede345d.jpeg',
   phone: '01841916563',
   internationalPhone: '8801841916563',
+  youtubeUrl: 'https://youtube.com/@krishidibanishi5953?si=k1BL_vbOyPUvVPXE',
   dhakaOfficeEn: 'Opposite Dhaka Airport, Naddapara Boishakhi Mor, Dhaka, Bangladesh.',
   dhakaOfficeBn: 'ঢাকা এয়ারপোর্টের বিপরীতে, নদ্দাপাড়া বৈশাখী মোড়, ঢাকা।',
   boguraOfficeEn: 'Shahjahanpur, Beside Fotki Bridge, Madrasa Market (2nd Floor), Bogura, Bangladesh.',

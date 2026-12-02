@@ -10,6 +10,7 @@ import {
   Truck,
   ArrowRight,
   RotateCcw,
+  Youtube,
 } from 'lucide-react';
 import { Product, Category, COMPANY_INFO, ORIGIN_COUNTRIES } from '../types';
 import { ProductCard } from './ProductCard';
@@ -150,13 +151,22 @@ export function HomePage({
               AGRO TRAD provides domestic and imported machinery for farms and agricultural businesses. We supply modern equipment from China, Turkey, India, and Vietnam with transparent product specifications and hands-on support.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#catalog"
                 className="inline-flex items-center gap-2 px-6 py-3 text-sm font-semibold rounded-lg bg-[#EA580C] hover:bg-[#C2410C] text-white transition-colors min-h-[44px]"
               >
                 <span>Browse Machinery</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </a>
+              <a
+                href={COMPANY_INFO.youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold rounded-lg bg-[#DC2626] hover:bg-[#B91C1C] text-white transition-colors min-h-[44px]"
+              >
+                <Youtube className="w-4 h-4" aria-hidden="true" />
+                <span>YouTube Channel</span>
               </a>
               <ContactButtons variant="hero" onContactForPrice={() => onInquire(null)} />
             </div>

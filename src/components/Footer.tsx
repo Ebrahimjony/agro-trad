@@ -1,4 +1,4 @@
-import { Phone, MapPin, MessageCircle } from 'lucide-react';
+import { Phone, MapPin, MessageCircle, Youtube } from 'lucide-react';
 import { COMPANY_INFO, DEFAULT_CATEGORIES } from '../types';
 
 interface FooterProps {
@@ -41,6 +41,15 @@ export function Footer({ onNavigate, onSelectCategory }: FooterProps) {
               >
                 <MessageCircle className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>WhatsApp</span>
+              </a>
+              <a
+                href={COMPANY_INFO.youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold bg-[#DC2626] hover:bg-[#B91C1C] text-white rounded-lg transition-colors"
+              >
+                <Youtube className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>YouTube</span>
               </a>
             </div>
           </div>
